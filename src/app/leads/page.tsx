@@ -186,7 +186,8 @@ const MeetTheBoardPage: React.FC = () => {
     <div className="full-screen-container">
       <div className="content-wrapper">
         <div
-          className={`${view === 'board' ? 'h-screen' : 'min-h-screen'} w-full flex flex-col items-center px-4 py-8 relative overflow-x-hidden`}
+          className="min-h-screen w-full flex flex-col items-center px-4 py-8 relative overflow-x-hidden"
+
           style={{
             backgroundImage: `
               linear-gradient(to right, ${themeColors.gridOpacity} 1px, transparent 1px),
