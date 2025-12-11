@@ -158,14 +158,14 @@ const MeetTheBoardPage: React.FC = () => {
   const getThemeColors = () => {
     return isDarkMode
       ? {
-        background: "linear-gradient(to bottom, #00040d 0%, #002855 100%)",
+        background: "linear-gradient(180deg, #001a33 0%, #004080 100%)",
         lineColor: "#0B3A79",
         borderColor: "#1e40af",
         textColor: "text-white",
         gridOpacity: "rgba(255, 255, 255, 0.1)"
       }
       : {
-        background: "linear-gradient(to bottom, #e0f2fe 0%, #87ceeb 100%)",
+        background: "linear-gradient(to bottom, #e0f2fe 0%, #87ceeb 60%)",
         lineColor: "#1e88e5",
         borderColor: "#3b82f6",
         textColor: "text-gray-900",
